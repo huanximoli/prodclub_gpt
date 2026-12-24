@@ -1,0 +1,214 @@
+﻿/* 设计变量：修改这里，就能统一调整全站颜色和版心宽度 */
+:root {
+  --ink: #14282b;
+  --muted: #556669;
+  --green: #00856a;
+  --mint: #00ae87;
+  --line: #deeae7;
+  --width: 1160px;
+  scroll-padding-top: 78px;
+  scroll-behavior: smooth;
+}
+* { box-sizing: border-box }
+body { margin: 0; color: var(--ink); font: 16px/1.75 Arial, "PingFang SC", "Microsoft YaHei", sans-serif }
+h1,h2,h3,p,blockquote { margin: 0 }
+h1,h2,h3 { line-height: 1.3 }
+h2 { font-size: clamp(26px, 2.55vw, 36px); letter-spacing: -.035em }
+h3 { font-size: 20px; margin-bottom: 8px }
+p,li,blockquote { color: var(--muted) }
+a { color: var(--green); text-underline-offset: 4px }
+a:hover { text-decoration: underline }
+button,summary { cursor: pointer }
+button { font: inherit; color: var(--ink); background: transparent; border: 0 }
+:focus-visible { outline: 3px solid #267aee; outline-offset: 4px }
+svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle }
+.out { transform: rotate(-45deg) }
+.wrap { width: min(88%, var(--width)); margin: auto }
+.bar,.brand,nav,.btn,.actions,.label,#contact,footer { display: flex; align-items: center }
+.bar,#contact,footer { justify-content: space-between; gap: 24px }
+
+/* 顶部导航始终可见，锚点滚动时给导航留出高度 */
+header { position: sticky; top: 0; background: #fffffffa; border-bottom: 1px solid var(--line); z-index: 5 }
+.bar { min-height: 76px }
+#menu { display: none }
+.brand,nav a,.btn { color: var(--ink); text-decoration: none; white-space: nowrap }
+.brand { font-size: 22px; font-weight: 750; letter-spacing: -.04em }
+.brand img { margin-right: 10px }
+.brand span { margin-left: 6px; color: var(--mint) }
+nav { gap: clamp(20px, 2.45vw, 38px); font-size: 15px }
+nav a { position: relative; font-weight: 500 }
+nav a:hover,nav [aria-current] { color: var(--green); text-decoration: none }
+nav [aria-current]::after { content: ""; position: absolute; inset: auto 20% -9px; height: 3px; border-radius: 2px; background: var(--mint) }
+.btn { justify-content: center; gap: 10px; padding: 0 24px; min-height: 54px; font-weight: 600; border-radius: 14px; transition: transform .2s, box-shadow .2s }
+.btn:hover,.brand:hover { text-decoration: none }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 9px 22px #104d4424 }
+.dark { color: white; background: var(--ink); min-height: 42px; font-size: 15px; padding: 0 20px; border-radius: 24px }
+.dark svg { width: 17px }
+.primary { background: linear-gradient(110deg,#009d7b,#008569); color: white; box-shadow: 0 7px 18px #00a68125 }
+.outline { border: 1px solid #c6dad5; background: #ffffffcf }
+
+/* 首屏：浅色光晕衬托透明矢量插画 */
+#home { background: radial-gradient(ellipse 40% 85% at 73% 55%,#bdf6e5,transparent), linear-gradient(105deg,#f8fffd,#e7fbf5 75%,#f6fffc); overflow: hidden }
+.hero { display: grid; grid-template-columns: 51% 49%; align-items: center; padding-block: clamp(40px,4vw,68px) }
+.label { width: fit-content; gap: 9px; font-size: 14px; font-weight: 600; color: var(--green); background: #def8ee; padding: 5px 14px; border-radius: 22px }
+.label i { background: var(--mint); width: 8px; height: 8px; border-radius: 50%; box-shadow: 0 0 0 4px #00ae8717 }
+h1 { font-size: clamp(52px,5.8vw,82px); letter-spacing: -.05em; margin: 17px 0 8px }
+h1 span,h2 span { color: var(--mint) }
+.hero h2 { font-size: clamp(25px,2.38vw,34px); letter-spacing: -.025em }
+.benefits { display: grid; grid-template-columns: repeat(2, max-content); gap: 6px 24px; margin-top: 18px; font-size: 17px; font-weight: 600; text-align: left }
+.benefits > *::before { content: "✓"; color: var(--green); margin-right: 7px }
+.terms { margin: 8px 0 16px; font-size: 13px; text-wrap: balance }
+.actions { gap: 16px }
+.assistant { width: 100%; height: auto; animation: float 5s ease-in-out infinite }
+@keyframes float { 50% { transform: translateY(-9px) } }
+
+/* 充值入口和优惠码 */
+.coupon { display: inline-flex; align-items: center; gap: 14px; border: 1px dashed #66bca7; background: #ffffffb0; border-radius: 12px; padding: 8px 14px; margin-bottom: 22px; font-size: 15px }
+.coupon code { font: bold 21px/1.4 Consolas, monospace; letter-spacing: .07em; color: var(--green) }
+.coupon button { padding: 2px 0 2px 14px; border-left: 1px solid #b8dbd3; color: var(--green); font-size: 14px; font-weight: bold }
+.notice { font-size: 13px; margin-top: 14px; text-wrap: balance }
+#plans .grid { align-items: stretch }
+#plans .paid { display: flex; flex-direction: column; border-color: #7ccebb }
+.paid p { margin-bottom: 20px }
+.paid .btn { min-height: 44px; margin-top: auto }
+@media (max-width: 1000px) { .paid { order: -1 } }
+@media (max-width: 560px) { .coupon { gap: 9px; padding-inline: 10px } .coupon button { padding-left: 9px } }
+
+/* 价格、补充套餐与付款前提示 */
+.paid .price { color: var(--ink); font: bold clamp(32px, 3vw, 42px)/1.3 Arial,sans-serif; margin: 6px 0 }
+.price small { font-size: 15px; color: var(--muted); font-weight: 400 }
+.saving { font-size: 14px; color: var(--muted); margin-bottom: 8px }
+.saving span { color: #006954; background: #def8ee; padding: 4px 8px; border-radius: 8px; white-space: nowrap }
+.paid .btn { padding-inline: 10px }
+/* 独立的按份报价，窄屏下依次展示用途、单价和入口 */
+.sms-link { display: inline-block; margin-top: 12px; font-weight: 600 }
+.sms-offer { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 28px; margin-top: 24px; padding: 26px; background: white; border: 1px solid #7ccebb; border-radius: 20px; text-align: left }
+.sms-offer p,.sms-price { font-size: 15px; color: var(--muted) }
+.sms-price strong { color: var(--ink); font-size: 28px }
+.sms-offer .btn { min-height: 44px }
+@media (max-width: 800px) {
+  .sms-offer { grid-template-columns: 1fr; gap: 14px; padding: 20px }
+}
+.extras { text-align: left; margin: 28px auto 0; max-width: 820px }
+.extras details { border-top: 1px solid var(--line); padding-bottom: 10px }
+.extras summary { padding-block: 16px 6px }
+.extras summary::after { top: 10px }
+.extras dl div { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line) }
+.extras dd { margin: 0; font-weight: bold; white-space: nowrap }
+.conditions { background: #f4faf8; border: 1px solid var(--line); padding: 20px; border-radius: 12px; margin-top: 24px }
+.conditions strong { font-size: 18px }
+.conditions p { margin: 10px 0 }
+#recharge { border-bottom: 1px solid var(--line) }
+@media (min-width: 1001px) and (max-width: 1150px) {
+  nav { gap: 14px; font-size: 14px }
+  .bar { gap: 12px }
+  #plans article { padding: 18px }
+}
+/* 功能和套餐共享网格，卡片高度由各自内容决定 */
+.block { padding-block: 72px }
+.block > p,.lesson p,#contact p { margin-top: 12px }
+.tint { background: #f4faf8 }
+#features,#plans { text-align: center }
+.grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; text-align: left; margin-top: 34px; align-items: start }
+.grid > * { background: white; border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 5px 18px #153f3507 }
+.grid details { transition: transform .25s,border-color .25s }
+.grid details:hover,.grid details[open] { transform: translateY(-4px); border-color: #76d8be }
+summary { position: relative; list-style: none; font-weight: 600; padding: 22px 36px 22px 0 }
+summary::-webkit-details-marker { display: none }
+summary::after { content: "+"; position: absolute; right: 6px; top: 16px; color: var(--green); font: 26px/1.5 Arial }
+details[open] summary::after { content: "−" }
+.grid summary,article { padding: 26px }
+.grid summary { color: var(--muted); font-size: 15px; font-weight: 400 }
+.grid summary::after { right: 25px; top: 24px; color: #67817c }
+.grid strong { display: block; font-size: 21px; color: var(--ink); margin: 16px 0 4px }
+.icon { display: block; width: 52px; height: 52px; padding: 12px; color: #009674; background: #dcf9f0; border-radius: 15px }
+.purple { color: #8057df; background: #f1eaff }
+.blue { color: #317de5; background: #e6f2ff }
+.orange { color: #df751e; background: #fff0de }
+article h3 { font-size: 28px }
+article b,.lesson span { color: var(--green) }
+article p { margin-top: 10px }
+#plans .grid + p { margin-top: 30px; font-size: 14px }
+
+/* 教程步骤、示例、FAQ 与页脚 */
+.lesson { display: grid; grid-template-columns: 38% 1fr; gap: 6% }
+.lesson span { display: block; font: bold 14px/2 monospace; letter-spacing: .12em; margin-bottom: 10px }
+.lesson p { margin-bottom: 12px }
+#codex,footer { border-top: 1px solid var(--line) }
+ol { margin: 0; padding: 0; list-style: none; counter-reset: step }
+li { position: relative; padding-left: 54px; counter-increment: step }
+li::before { content: counter(step); position: absolute; left: 0; top: -3px; font-weight: bold; color: var(--green); background: #def8ee; border-radius: 50%; width: 36px; line-height: 36px; text-align: center }
+li + li { margin-top: 32px }
+li h3 { color: var(--ink) }
+blockquote { background: #f1faf7; padding: 18px; border-radius: 12px; margin-top: 16px; font-size: 15px }
+.grid blockquote { margin: 0 14px 14px }
+blockquote button { display: block; margin-top: 10px; padding: 0; color: var(--green); font-weight: bold }
+#faq .wrap { max-width: 850px }
+#faq h2 { margin-bottom: 20px }
+#faq details { border-bottom: 1px solid #d6e6e2 }
+#faq p { padding-bottom: 22px }
+footer { padding-block: 32px; font-size: 14px }
+footer p { max-width: 660px }
+footer a,footer b { white-space: nowrap }
+
+/* 小屏幕让内容自然换行。未启用脚本时，仍然能看到导航 */
+@media (max-width: 1000px) {
+  .grid { grid-template-columns: repeat(2,1fr) }
+  .actions .btn { padding-inline: 15px; font-size: 15px }
+  .bar { flex-wrap: wrap; min-height: 66px; gap: 12px }
+  .bar .dark { margin-left: auto }
+  nav { order: 4; width: 100%; flex-wrap: wrap; justify-content: center; padding-bottom: 18px }
+  #menu:not([hidden]) { display: block; padding: 8px }
+  .bar.ready nav { display: none }
+  .bar.ready nav.open { display: grid; grid-template-columns: 1fr 1fr; text-align: center }
+  .bar:not(.ready) { padding-top: 10px }
+  nav [aria-current]::after { display: none }
+  header:has(.bar:not(.ready)) { position: static }
+}
+@media (max-width: 800px) {
+  .hero,.lesson { grid-template-columns: 1fr; gap: 32px }
+  .hero { text-align: center; padding: 46px 0 15px }
+  .label { margin: auto }
+  .actions { justify-content: center; gap: 10px }
+  .assistant { width: min(95%,420px); margin: auto }
+  .block { padding-block: 48px }
+  .benefits { justify-content: center; font-size: clamp(13px, 3.9vw, 16px); column-gap: 3vw }
+  .benefits > *::before { margin-right: 4px }
+  #contact,footer { flex-direction: column; align-items: flex-start; gap: 16px }
+}
+@media (max-width: 560px) {
+  .wrap { width: 90% }
+  .brand { font-size: 18px }
+  .brand img { width: 31px; height: 31px; margin-right: 6px }
+  .bar { gap: 5px }
+  .bar .dark { font-size: 13px; min-height: 35px; padding: 0 11px; gap: 4px }
+  h1 { font-size: 12.5vw }
+  .hero h2 { font-size: 6vw }
+  .actions .btn { font-size: 14px; min-height: 48px; gap: 6px; padding-inline: 12px }
+  .actions svg { width: 17px }
+  .grid { grid-template-columns: 1fr; gap: 14px; margin-top: 24px }
+  li { padding-left: 43px }
+  .block > p { font-size: 15px }
+}
+@media (max-width: 389px) {
+  .brand { font-size: 16px }
+  .brand img { width: 26px; height: 26px }
+  .bar .dark svg { display: none }
+}
+@media (max-width: 360px) {
+  .actions { flex-direction: column; align-items: stretch }
+}
+/* 尊重系统的减少动态效果设置 */
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto }
+  * { animation: none !important; transition: none !important }
+}
+.accounts { width: min(100%, 350px) }
+.accounts div { display: flex; gap: 12px; align-items: center; padding: 4px 0; font-weight: bold }
+.accounts div + div { border-top: 1px solid var(--line) }
+.accounts code { font: 600 17px Consolas, monospace }
+.accounts button { margin-left: auto; min-height: 44px; color: var(--green); font-size: 14px }
+.accounts button:hover { text-decoration: underline }
+@media (min-width: 801px) and (max-width: 1050px) {
+  #contact { flex-wrap: wrap }
+}

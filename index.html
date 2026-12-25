@@ -3,17 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ChatGPT 充值指南｜Plus 和 Pro 价格、支付宝付款与开票</title>
-  <meta name="description" content="ChatGPT Plus 和 Pro 怎么充值？对比 ProdClub 各档月价，了解个人账号开通条件、支付宝付款步骤、到账时间、质保和发票申请，另附 Codex 接码报价。">
-  <!-- 分享预览。确定正式域名后，再添加指向首页的绝对规范网址。 -->
+  <title>ChatGPT Plus / Pro 充值指南｜套餐价格、支付宝付款与 ProdClub 优惠码</title>
+  <meta name="description" content="对比 ChatGPT Plus 和三档 Pro 的 ProdClub 月价与优惠后价格，查看优惠码、支付宝付款步骤、到账时间和开票条件。个人号代充需要提供登录会话，付款前请了解风险。">
+  <link rel="canonical" href="https://aizhichong.top/">
+  <meta property="og:url" content="https://aizhichong.top/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://aizhichong.top/#website",
+        "name": "ChatGPT 充值指南",
+        "url": "https://aizhichong.top/",
+        "inLanguage": "zh-CN"
+      },
+      {
+        "@type": "WebPage",
+        "url": "https://aizhichong.top/",
+        "name": "ChatGPT Plus / Pro 充值指南｜套餐价格、支付宝付款与 ProdClub 优惠码",
+        "isPartOf": { "@id": "https://aizhichong.top/#website" },
+        "inLanguage": "zh-CN"
+      }
+    ]
+  }
+  </script>
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:site_name" content="ChatGPT 充值指南">
-  <meta property="og:title" content="ChatGPT 充值指南｜Plus 和 Pro 价格、支付宝付款与开票">
-  <meta property="og:description" content="对比 Plus 和 Pro 套餐，查看个人号直充流程、到账时间和开票条件。">
+  <meta property="og:title" content="ChatGPT Plus / Pro 充值指南｜套餐价格、支付宝付款与 ProdClub 优惠码">
+  <meta property="og:description" content="比较 ProdClub 各档套餐的优惠前后价格，了解个人账号开通条件、登录会话风险和开票流程。">
   <!-- 相对路径让网页在本地和 GitHub Pages 项目子目录中都能加载资源 -->
   <link rel="icon" href="./images/jasmine.svg">
   <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/copy.js"></script>
   <script defer src="./js/main.js"></script>
 </head>
 <body>
@@ -30,9 +53,9 @@
         <a href="#home" aria-current="location">首页</a>
         <a href="#plans">充值套餐</a>
         <a href="#recharge">充值步骤</a>
-        <a href="#features">功能介绍</a>
         <a href="#start">注册安装</a>
-        <a href="#codex">Codex 教程</a>
+        <a href="#compare">套餐对比</a>
+        <a href="#features">功能介绍</a>
         <a href="#faq">常见问题</a>
       </nav>
       <a class="btn dark" href="https://prodclub.ai/r/2D6HA3" target="_blank" rel="sponsored noopener noreferrer" aria-label="前往 ProdClub 充值（推广链接，新窗口）">立即充值 <svg class="out"><use href="#arrow"/></svg></a>
@@ -44,7 +67,7 @@
     <section id="home">
       <div class="wrap hero">
         <div>
-          <p class="label"><i></i> ProdClub · 高效稳定  值得信赖</p>
+          <a class="label" href="#upgrade-refund"><i></i>ProdClub 新公告 · Plus 升 Pro 可自动退差价 ↓</a>
           <h1>ChatGPT <span>充值</span></h1>
           <h2>Plus / Pro 个人账号订阅</h2>
           <!-- 四项充值服务，开票与质保细则见下方常见问题 -->
@@ -52,7 +75,7 @@
             <span>支持支付宝支付</span>
             <span>个人号自助直充</span>
             <a href="#service">有质保，可开发票*</a>
-            <span>通常 1–2 分钟到账</span>
+            <span>升级退差价</span>
           </div>
           <p class="terms">* 质保期以报价为准，开票限标注可开票的支付宝订单。</p>
           <div class="coupon">优惠码 <code>2D6HA3</code><button id="copy-code" type="button" aria-live="polite">复制优惠码</button></div>
@@ -63,7 +86,7 @@
           <p class="notice">个人号代充需提供登录会话。<a href="#recharge">查看开通条件和流程 ↓</a></p>
           <a class="sms-link" href="#codex-sms">Codex 接码 · ¥19.88 / 份 ↓</a>
         </div>
-        <img class="assistant" src="./images/assistant.svg" width="560" height="460" alt="头顶茉莉花的小机器人在对话框和代码符号之间挥手">
+        <img class="assistant" src="./images/assistant.svg" width="560" height="460" fetchpriority="high" alt="头顶茉莉花的小机器人在对话框和代码符号之间挥手">
       </div>
     </section>
 
@@ -71,23 +94,26 @@
     <section class="tint" id="plans">
       <div class="wrap block">
         <h2>ChatGPT Plus 和 Pro 每月多少钱？</h2>
-        <p>以下为 ProdClub 推广码 <b>2D6HA3</b> 对应的人民币月价，核对于 2026 年 12 月 24 日。</p>
+        <p>以下为 ProdClub 推广码 <b>2D6HA3</b> 对应的人民币月价，核对于 2026 年 12 月 25 日。</p>
         <div class="grid">
           <article class="paid">
+            <img class="plan-logo" src="./images/codex.svg" width="54" height="58" alt="Codex">
             <h3>Plus</h3>
-            <p class="price">¥130<small> / 月</small></p>
-            <div class="saving">标价 ¥168　<span>省 ¥38</span></div>
+            <p class="price">¥132<small> / 月</small></p>
+            <div class="saving">标价 ¥168　<span>省 ¥36</span></div>
             <p>日常写作、学习和轻量编程，可以从 Plus 开始。</p>
             <a class="btn primary" href="https://prodclub.ai/r/2D6HA3" target="_blank" rel="sponsored noopener noreferrer">Plus 充值 <svg class="out"><use href="#arrow"/></svg></a>
           </article>
           <article class="paid">
+            <img class="plan-logo" src="./images/codex.svg" width="54" height="58" alt="Codex">
             <h3>Pro 10x</h3>
-            <p class="price">¥690<small> / 月</small></p>
-            <div class="saving">标价 ¥800　<span>省 ¥110</span></div>
+            <p class="price">¥698<small> / 月</small></p>
+            <div class="saving">标价 ¥800　<span>省 ¥102</span></div>
             <p>经常使用 Codex，Plus 额度不够时可考虑这一档。</p>
             <a class="btn primary" href="https://prodclub.ai/r/2D6HA3" target="_blank" rel="sponsored noopener noreferrer">Pro 10x 充值 <svg class="out"><use href="#arrow"/></svg></a>
           </article>
           <article class="paid">
+            <img class="plan-logo" src="./images/codex.svg" width="54" height="58" alt="Codex">
             <h3>Pro 20x</h3>
             <p class="price">¥1328<small> / 月</small></p>
             <div class="saving">标价 ¥1588　<span>省 ¥260</span></div>
@@ -95,9 +121,10 @@
             <a class="btn primary" href="https://prodclub.ai/r/2D6HA3" target="_blank" rel="sponsored noopener noreferrer">Pro 20x 充值 <svg class="out"><use href="#arrow"/></svg></a>
           </article>
           <article class="paid">
+            <img class="plan-logo" src="./images/codex.svg" width="54" height="58" alt="Codex">
             <h3>Pro 50x</h3>
-            <p class="price">¥3568<small> / 月</small></p>
-            <div class="saving">标价 ¥4300　<span>省 ¥732</span></div>
+            <p class="price">¥3588<small> / 月</small></p>
+            <div class="saving">标价 ¥4300　<span>省 ¥712</span></div>
             <p>适合持续进行高强度开发、需要更多额度的个人用户。</p>
             <a class="btn primary" href="https://prodclub.ai/r/2D6HA3" target="_blank" rel="sponsored noopener noreferrer">Pro 50x 充值 <svg class="out"><use href="#arrow"/></svg></a>
           </article>
@@ -154,7 +181,48 @@
       </ol>
     </section>
 
-    <!-- 4. 点击功能卡片，展开一条可以尝试的提示词 -->
+    <!-- 4. 有序列表表示操作顺序，示例可以直接复制 -->
+    <section class="wrap block lesson" id="start">
+      <div><span>CHATGPT</span><h2>注册与安装</h2><p>浏览器就能开始，安装应用是可选步骤。</p></div>
+      <ol>
+        <li><h3>打开官网并注册</h3>进入 <a href="https://chatgpt.com/">chatgpt.com ↗</a>，选择“注册”（Sign up），使用自己的邮箱或页面提供的登录方式，按照官方提示完成验证。已有账号可直接登录。</li>
+        <li><h3>选择设备</h3>在<a href="https://chatgpt.com/download/">官方下载页 ↗</a>选择对应的电脑系统并运行安装程序。手机用户可从该页进入 App Store 或 Google Play，确认发布者为 OpenAI 后安装。</li>
+        <li><h3>发起第一次对话</h3>登录后新建聊天，把下面的问题粘贴到输入框发送。回答太难时，可以追问“换个生活中的例子”。<blockquote>我第一次学做网页，每天有 20 分钟。请安排三天的学习计划，每天给我一个能在浏览器里验证的小练习。</blockquote></li>
+      </ol>
+    </section>
+    <!-- 5. 官方美元月费与上方第三方报价分开呈现 -->
+    <section class="wrap block" id="compare" aria-labelledby="compare-title">
+      <h2 id="compare-title">Plus 和三档 Pro 有什么区别？</h2>
+      <p>四档都能用 Codex、上传文件、生成图片和做深度研究。升级到 Pro 可使用 Pro 模型，处理更长的对话和代码任务，生成图片也更快。</p>
+      <div class="tiers">
+        <div class="tier-head" aria-hidden="true"><span>套餐</span><span>官方月费（美元）</span><span>功能与用量</span><span>适合的使用场景</span></div>
+        <div class="tier">
+          <h3>Plus</h3><strong>$20<small> / 月</small></strong>
+          <p>支持高级推理、文档分析和 Codex 编程，每周额度低于 Pro。</p>
+          <p>日常写作、学习、读报告，偶尔写代码或排查错误。</p>
+        </div>
+        <div class="tier">
+          <h3>Pro 100</h3><strong>$100<small> / 月</small></strong>
+          <p>增加每周额度，提供更大的上下文和更高的深度研究额度。未包含 Ultrafast 超高速模式。</p>
+          <p>经常用完 Plus 额度，需要分析长文档或连续修改多个代码文件。</p>
+        </div>
+        <div class="tier">
+          <h3>Pro 200</h3><strong>$200<small> / 月</small></strong>
+          <p>每周额度高于 Pro 100。GPT-6.2 Sol Work 支持 Ultrafast，在 Codex 中该模型名为 GPT-6.2 Sol。</p>
+          <p>每天用 Codex 开发、测试和调试，希望缩短多轮任务的等待时间。</p>
+        </div>
+        <div class="tier">
+          <h3>Pro 500</h3><strong>$500<small> / 月</small></strong>
+          <p>三档中每周额度最高。除 Pro 200 支持的模型外，最多还有 3 款模型可用 Ultrafast。</p>
+          <p>长期并行处理多个项目，频繁进行深度研究，Pro 200 额度仍不够用。</p>
+        </div>
+      </div>
+      <p class="tier-note">Pro 的每周额度由 ChatGPT 和 Codex 共享，具体消耗随任务而变。可在「设置 → 用量」查看剩余额度。<br>
+        以上为 OpenAI 美元月费，<a href="#plans">上方人民币价格</a>为第三方报价。详见 <a href="https://chatgpt.com/pricing/">官方定价</a>和 <a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers">Pro 档位说明</a>。</p>
+      <p class="tier-note">还有额度却用不了 Codex？升级前先看<a href="./codex-capacity.html">“所选模型当前容量不足”排查指南</a>。</p>
+    </section>
+
+    <!-- 6. 点击功能卡片，展开一条可以尝试的提示词 -->
     <section class="wrap block" id="features">
       <h2>ChatGPT 能做什么<span>？</span></h2>
       <p>选择一个你感兴趣的场景，试试里面的提问示例。</p>
@@ -190,29 +258,17 @@
       </div>
     </section>
 
-    <!-- 5、6. 有序列表表示操作顺序，示例可以直接复制 -->
-    <section class="wrap block lesson" id="start">
-      <div><span>CHATGPT</span><h2>注册与安装</h2><p>浏览器就能开始，安装应用是可选步骤。</p></div>
-      <ol>
-        <li><h3>打开官网并注册</h3>进入 <a href="https://chatgpt.com/">chatgpt.com ↗</a>，选择“注册”（Sign up），使用自己的邮箱或页面提供的登录方式，按照官方提示完成验证。已有账号可直接登录。</li>
-        <li><h3>选择设备</h3>在<a href="https://chatgpt.com/download/">官方下载页 ↗</a>选择对应的电脑系统并运行安装程序。手机用户可从该页进入 App Store 或 Google Play，确认发布者为 OpenAI 后安装。</li>
-        <li><h3>发起第一次对话</h3>登录后新建聊天，把下面的问题粘贴到输入框发送。回答太难时，可以追问“换个生活中的例子”。<blockquote>我第一次学做网页，每天有 20 分钟。请安排三天的学习计划，每天给我一个能在浏览器里验证的小练习。</blockquote></li>
-      </ol>
-    </section>
-    <section class="wrap block lesson" id="codex">
-      <div><span>CODEX</span><h2>用 Codex 写第一个网页</h2><p>从一个空文件夹开始，做一个能互动的页面。</p><a href="https://developers.openai.com/codex/quickstart/">阅读官方快速入门 ↗</a></div>
-      <ol>
-        <li><h3>准备练习项目</h3>在电脑上新建空文件夹 hello-ai。打开支持 Codex 的桌面应用，登录后选择本地项目，打开这个文件夹。</li>
-        <li><h3>描述任务和限制</h3>在项目对话中发送下面的要求。遇到权限提示时，先检查将执行的操作和涉及的文件。<blockquote>请在当前目录创建 index.html，写一个带按钮的网页。点击按钮后，把标题从“你好”改为“你好，茉莉”。只用原生 HTML、CSS 和 JavaScript，加上中文注释，不安装依赖，不提交 Git。</blockquote></li>
-        <li><h3>检查并测试</h3>查看 Codex 列出的文件改动，双击 index.html 用浏览器打开。点击按钮，确认标题改变。如果无效，把实际现象告诉 Codex，请它解释原因并做最小修改。</li>
-      </ol>
-    </section>
-
     <!-- 7. 浏览器原生支持 details 展开和键盘操作 -->
     <section class="tint" id="faq">
       <div class="wrap block">
         <h2>ChatGPT 充值常见问题</h2>
-        <details><summary>ChatGPT Plus 和 Pro 怎么选？</summary><p>先看最近一个月的使用情况。如果日常写作和编程很少遇到额度限制，可以继续用现有套餐。如果经常在同一项任务上用完额度，先查<a href="https://chatgpt.com/pricing/">官方套餐说明</a>，确认升级能提高这项额度，再比较<a href="#plans">各档月价</a>。例如，按本页报价，Plus 升到 Pro 10x 每月多花 560 元。</p></details>
+        <details id="upgrade-refund">
+          <summary>在其他平台买的 Plus，升 Pro 也能自动退差价吗？</summary>
+          <p>根据 ProdClub 新公告，<strong>无论原来的 Plus 在哪个平台购买</strong>，只要在 ProdClub 成功覆盖升级到 Pro，系统就会自动退还差价，无需申请，也无需联系客服。</p>
+          <p>下单前请先确认原订阅能否覆盖升级。按<a href="https://prodclub.ai/guide/upgrade-pro">平台升级指南</a>，目前仅菲律宾区 Plus 支持直接升级。退款按 OpenAI 账单对原订阅剩余时间的实际抵扣金额折算为人民币，具体金额以官方核算为准。</p>
+          <p>公开指南仍列有人工办理流程，请以订单页提示为准。若升级后未收到自动退款，可凭新 Pro 订单号联系 <a href="https://prodclub.ai/help">ProdClub 客服</a>核实。</p>
+        </details>
+        <details><summary>ChatGPT Plus 和 Pro 怎么选？</summary><p>先看最近一个月的使用情况。如果日常写作和编程很少遇到额度限制，可以继续用现有套餐。如果经常在同一项任务上用完额度，先查<a href="https://chatgpt.com/pricing/">官方套餐说明</a>，确认升级能提高这项额度，再比较<a href="#plans">各档月价</a>。例如，按本页报价，Pro 10x 比 Plus 每月贵 566 元。</p></details>
         <details id="service"><summary>质保多久？如何申请发票？</summary><p>每个套餐的<a href="https://prodclub.ai/guide/refund">售后条款</a>会注明质保天数。质保期内订阅出现问题，可凭订单号联系 ProdClub 客服。需要发票时，请选带「可开发票」标记的套餐并使用支付宝付款。开通后向客服申请，按<a href="https://prodclub.ai/guide/invoice">开票说明</a>另收开票金额的 6%。</p></details>
         <details><summary>自助直充会换号吗？多久能到账？</summary><p>订阅直接开通到你自己的 ChatGPT 账号，不换号、不共享。完成开通所需步骤后，通常 1–2 分钟到账。如果需要额外验证，时间可能延长。订单页会自动显示结果。</p></details>
         <details><summary>需要注册 ProdClub 吗？能用支付宝吗？</summary><p>不用另注册 ProdClub 账号。下单时填写收件邮箱，支持支付宝扫码付款。<a href="#recharge">查看个人账号开通条件</a></p></details>
@@ -220,6 +276,10 @@
         <details><summary>怎么使用充值优惠码？</summary><p>在<a href="#home">首页</a>复制优惠码 2D6HA3，进入 ProdClub 后核对套餐和优惠码。如果页面提供优惠码输入框，可粘贴后查看实付金额。付款前请确认服务条款和退款规则。</p></details>
         <details><summary>充值由谁处理？</summary><p>本站只提供推广链接，不处理付款或账号登录。订单和售后请联系 ProdClub。请勿向第三方提供密码、验证码、登录会话（Session）或访问令牌。你也可以通过 <a href="https://chatgpt.com/pricing/">ChatGPT 官网</a>订阅。</p></details>
         <details><summary>必须注册或付费才能开始吗？</summary><p>部分地区可以在网页上直接试用，页面也可能要求登录。想保存聊天记录可以注册免费账号。</p></details>
+        <details id="codex-capacity"><summary>Codex 提示“所选模型当前容量不足”，怎么办？</summary>
+          <p>先换一个可用模型，或等几分钟再试。检查服务状态和剩余用量，再决定是否联系支持。仅凭这个提示，无法判断账号是否受限。</p>
+          <p><a href="./codex-capacity.html">查看排查步骤、我的 7 天经历和可复制的客服消息 →</a></p>
+        </details>
         <details><summary>ChatGPT 和 Codex 有什么区别？</summary><p>想理解一段代码，可以直接问 ChatGPT。希望 AI 在你指定的项目里读文件、改代码并运行测试，可以用 Codex。</p></details>
         <details><summary>找不到教程里的功能怎么办？</summary><p>先检查登录账号、套餐和应用版本，再对照<a href="https://help.openai.com/">官方帮助中心 ↗</a>。功能可能按地区、平台或账号逐步开放。</p></details>
         <details><summary>怎样保护自己的隐私？</summary><p>本站无需登录。不要在提示词、截图或公开留言中包含密码、验证码、API 密钥或个人敏感信息。</p></details>

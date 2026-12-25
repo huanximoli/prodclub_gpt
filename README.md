@@ -7,7 +7,7 @@
 <p align="center">Plus / Pro 套餐对比 · ProdClub 优惠码 · Codex 编程入门</p>
 
 <p align="center">
-  <strong>ProdClub 优惠码 <code>2D6HA3</code></strong><br>
+  <a href="https://aizhichong.top/">访问正式网站</a> · <strong>ProdClub 优惠码 <code>2D6HA3</code></strong><br>
   <a href="#套餐对比">查看月价</a> ·
   <a href="#codex-接码">Codex 接码</a> ·
   <a href="#充值流程">了解充值流程</a> ·
@@ -32,12 +32,12 @@
 
 | ChatGPT 套餐 | 平台标价/月 | 使用优惠码后/月 | 每月可省 |
 | :--- | ---: | ---: | ---: |
-| Plus | ¥168 | **¥130** | ¥38 |
-| Pro 10x | ¥800 | **¥690** | ¥110 |
+| Plus | ¥168 | **¥132** | ¥36 |
+| Pro 10x | ¥800 | **¥698** | ¥102 |
 | Pro 20x | ¥1,588 | **¥1,328** | ¥260 |
-| Pro 50x | ¥4,300 | **¥3,568** | ¥732 |
+| Pro 50x | ¥4,300 | **¥3,588** | ¥712 |
 
-以上为 2026 年 12 月 24 日记录的 ProdClub 人民币报价，使用优惠码 `2D6HA3`。价格不会自动更新，请以订单页实付金额为准。档位名称沿用平台标注，具体功能与用量限制请查阅 [ChatGPT 官方套餐说明](https://chatgpt.com/pricing/)。
+以上为 2026 年 12 月 25 日记录的 ProdClub 人民币报价，使用优惠码 `2D6HA3`。价格不会自动更新，请以订单页实付金额为准。档位名称沿用平台标注，具体功能与用量限制请查阅 [ChatGPT 官方套餐说明](https://chatgpt.com/pricing/)。
 
 ## Codex 接码
 
@@ -96,6 +96,10 @@
 
 </details>
 
+## Codex 使用技巧
+
+[所选模型当前容量不足，怎么办？](./codex-capacity.html) 包含服务状态与用量排查、提交反馈、联系人工支持的消息模板和账号安全建议。
+
 ## 本地预览与维护
 
 下载仓库并解压，保持目录结构不变，双击 [index.html](./index.html) 即可在浏览器中预览，无需安装依赖。
@@ -104,17 +108,17 @@
 | --- | --- |
 | 充值价格、优惠码、联系方式 | [index.html](./index.html) 中的 `#plans`、`#home`、`#contact` |
 | 颜色、布局、手机样式 | [css/style.css](./css/style.css) 中的 `:root` 和 `@media` |
-| 菜单、章节高亮、一键复制 | [js/main.js](./js/main.js) |
+| 菜单、章节高亮、一键复制 | [js/main.js](./js/main.js)、[js/copy.js](./js/copy.js) |
 | 标志与机器人插画 | [images/](./images/) |
 
 调整价格时，请同步更新首页和本页的标价、优惠价、差额与核对日期。更换推广码时，请在整个仓库搜索旧码，逐一核对链接和可复制的文字。
 
 ### 上线与搜索收录
 
-GitHub 用于管理源码。本站主要推广第三方充值服务，请选择允许该类商业用途的静态托管服务，参阅 [GitHub Pages 使用限制](https://docs.github.com/zh/pages/getting-started-with-github-pages/github-pages-limits)。
+正式首页为 [https://aizhichong.top/](https://aizhichong.top/)，由腾讯云 EdgeOne Makers 托管。
 
-1. **发布静态文件。** 例如使用 [Cloudflare Pages 直接上传](https://developers.cloudflare.com/pages/get-started/direct-upload/)，把 `index.html`、`css/`、`js/`、`images/` 放在同一发布目录中。确认发布包最外层就能看到 `index.html`。只发布网站文件，别上传整个 Git 工作区。
-2. **检查公开网址。** 用手机流量和电脑无痕窗口分别打开首页，确认无需登录、返回 HTTP 200、图片与菜单可用。确定长期使用的 HTTPS 网址后，把它放在本 README 顶部和仓库的 Website 栏，再在首页添加指向这个网址的 `rel="canonical"` 和 `og:url`。更换域名时同步更新。
+1. **发布静态文件。** 更新现有生产项目时，确保发布目录根部包含 index.html、codex-capacity.html、robots.txt、sitemap.xml 和 css/、js/、images/。如已用 HTML 文件验证站点，请一并保留验证文件。
+2. **检查公开网址。** 分别打开[首页](https://aizhichong.top/)、[排障指南](https://aizhichong.top/codex-capacity.html)、[抓取规则](https://aizhichong.top/robots.txt)和[网站地图](https://aizhichong.top/sitemap.xml)，确认无需登录、返回 HTTP 200，内容依次为两份不同的网页、纯文本和 XML。如果出现 EdgeOne 404，请检查发布目录和域名绑定。如果所有路径都显示首页，请检查回退规则。更换域名时同步更新两页的 canonical、og:url、结构化数据、抓取规则和网站地图。
 3. **提交首页。** 在[百度搜索资源平台](https://ziyuan.baidu.com/linksubmit/index)、[必应网站管理员工具](https://www.bing.com/webmasters/about)及 [Google Search Console](https://search.google.com/search-console/) 分别添加并验证站点，按平台提示提交公开首页网址。若使用 HTML 文件或标签验证，后续部署请保留验证文件或标签。
-4. **检查收录。** 查看各平台的抓取情况和索引状态。当前只有一个网页，无需把章节锚点当成独立页面提交。以后增加独立教程时，为每篇设置独立标题、正文和站内链接，再把正式网址加入[网站地图](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=zh-cn)。
+4. **检查收录。** 查看各平台的抓取情况和索引状态。首页和 Codex 排障指南分别提交，章节锚点无需单独提交。以后增加独立教程时，为每篇设置独立标题、正文和站内链接，再把正式网址加入[网站地图](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=zh-cn)。
 5. **按真实搜索词改进。** 每周查看搜索词、展示次数和点击量。若很多人查询“ChatGPT 充值怎么开发票”，优先补充实际开票条件、费用示例和常见问题。更新价格时也要复核问答中的差价示例。

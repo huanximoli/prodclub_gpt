@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="224 102 566 604">
+  <title>Codex</title>
+  <g fill="none" stroke="#000" stroke-linejoin="round" stroke-width="32">
+    <path id="arm" d="M578 198 A124 124 0 0 0 360 279 V396 L504 479"/>
+    <use href="#arm" transform="rotate(60 504 403)"/>
+    <use href="#arm" transform="rotate(120 504 403)"/>
+    <use href="#arm" transform="rotate(180 504 403)"/>
+    <use href="#arm" transform="rotate(240 504 403)"/>
+    <use href="#arm" transform="rotate(300 504 403)"/>
+  </g>
+</svg>

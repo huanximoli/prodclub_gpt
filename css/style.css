@@ -35,7 +35,7 @@ header { position: sticky; top: 0; background: #fffffffa; border-bottom: 1px sol
 .brand { font-size: 22px; font-weight: 750; letter-spacing: -.04em }
 .brand img { margin-right: 10px }
 .brand span { margin-left: 6px; color: var(--mint) }
-nav { gap: clamp(20px, 2.45vw, 38px); font-size: 15px }
+nav { gap: clamp(14px, calc(5vw - 42px), 28px); font-size: 15px }
 nav a { position: relative; font-weight: 500 }
 nav a:hover,nav [aria-current] { color: var(--green); text-decoration: none }
 nav [aria-current]::after { content: ""; position: absolute; inset: auto 20% -9px; height: 3px; border-radius: 2px; background: var(--mint) }
@@ -103,7 +103,8 @@ h1 span,h2 span { color: var(--mint) }
 .conditions p { margin: 10px 0 }
 #recharge { border-bottom: 1px solid var(--line) }
 @media (min-width: 1001px) and (max-width: 1150px) {
-  nav { gap: 14px; font-size: 14px }
+  nav { gap: 10px; font-size: 14px }
+  .bar .brand { font-size: 19px }
   .bar { gap: 12px }
   #plans article { padding: 18px }
   .plan-logo { top: 16px; right: 14px; width: 42px; width: clamp(42px, 26cqi, 50px) }

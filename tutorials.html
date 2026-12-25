@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>教程中心｜ChatGPT 入门、订阅与 Codex 编程排障</title>
+  <meta name="description" content="按问题查找 ChatGPT 注册、提问、套餐选择和充值指南，跟着 Codex 网页练习动手改代码，排查模型容量不足。">
+  <link rel="canonical" href="https://aizhichong.top/tutorials.html">
+  <meta property="og:url" content="https://aizhichong.top/tutorials.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="教程中心｜ChatGPT 入门、订阅与 Codex 编程排障">
+  <meta property="og:description" content="按问题查找 ChatGPT 注册、提问、套餐选择和充值指南，跟着 Codex 网页练习动手改代码，排查模型容量不足。">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "教程中心",
+    "url": "https://aizhichong.top/tutorials.html",
+    "inLanguage": "zh-CN",
+    "isPartOf": { "@id": "https://aizhichong.top/#website" }
+  }
+  </script>
+  <link rel="icon" href="./images/jasmine.svg">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/tutorials.css">
+  <script defer src="./js/tutorials.js"></script>
+</head>
+<body>
+  <header><div class="wrap bar">
+    <a class="brand" href="./index.html"><img src="./images/jasmine.svg" width="36" height="36" alt="">ChatGPT <span>充值指南</span></a>
+    <a href="./index.html#plans">查看套餐 →</a>
+  </div></header>
+  <main>
+    <div class="shelf">
+      <div class="wrap">
+        <div>
+          <h1>教程<span>中心</span></h1>
+          <p>从第一次提问到用 Codex 改网页，找到下一步怎么做。</p>
+          <label hidden id="finder">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input type="search" aria-label="搜索教程" placeholder="搜索教程，如“容量不足”或“发票”">
+          </label>
+        </div>
+        <img src="./images/assistant.svg" width="560" height="460" alt="">
+      </div>
+    </div>
+    <div class="wrap directory">
+      <div id="filters" hidden role="group" aria-label="按主题筛选">
+        <button type="button" aria-pressed="true">全部</button>
+        <button type="button" aria-pressed="false">ChatGPT 入门</button>
+        <button type="button" aria-pressed="false">Codex 编程</button>
+        <button type="button" aria-pressed="false">问题排查</button>
+        <button type="button" aria-pressed="false">订阅与付款</button>
+        <span role="status"></span>
+      </div>
+      <div class="entries">
+        <a href="./chatgpt-prompts.html" data-keywords="提示词 写作 提问">
+          <small>ChatGPT 入门 · 独立教程</small>
+          <h2>怎么让 ChatGPT 写出能直接发的通知？</h2>
+          <p>从一段零散记录开始，练习补充背景、限制字数和核对事实。</p>
+        </a>
+        <a href="./codex-first-task.html" data-keywords="网页 入门 编程">
+          <small>Codex 编程 · 独立教程</small>
+          <h2>第一次用 Codex，怎样改好一个按钮？</h2>
+          <p>用一段 HTML 练习读代码、限定修改范围和验收结果。</p>
+        </a>
+        <a href="./codex-capacity.html" data-keywords="用量 报错 客服 限制">
+          <small>问题排查 · 独立教程</small>
+          <h2>Codex 提示“所选模型当前容量不足”怎么办？</h2>
+          <p>检查服务状态和剩余额度，复制求助消息，了解一次等待 7 天的经历。</p>
+        </a>
+        <a href="./index.html#compare" data-keywords="价格 充值">
+          <small>订阅与付款 · 首页章节</small>
+          <h2>ChatGPT Plus 和 Pro 怎么选？</h2>
+          <p>对比各档套餐的月费、使用额度和适合的任务。</p>
+        </a>
+        <a href="./index.html#start" data-keywords="下载 手机">
+          <small>ChatGPT 入门 · 首页章节</small>
+          <h2>如何注册、安装并开始第一次对话？</h2>
+          <p>找到官方入口，按设备选择客户端，试着安排三天学习计划。</p>
+        </a>
+        <a href="./index.html#recharge" data-keywords="付款 支付宝">
+          <small>订阅与付款 · 首页章节</small>
+          <h2>用支付宝充值前要确认什么？</h2>
+          <p>了解第三方开通条件、登录会话风险和订单查询步骤。</p>
+        </a>
+        <a href="./index.html#service" data-keywords="售后 充值">
+          <small>问题排查 · 首页章节</small>
+          <h2>如何申请发票、确认质保期？</h2>
+          <p>核对订单标记、付款方式与开票费用。</p>
+        </a>
+        <a href="./index.html#features" data-keywords="AI 工具 功能">
+          <small>ChatGPT 入门 · 首页章节</small>
+          <h2>ChatGPT 能帮我做哪些事？</h2>
+          <p>展开不同场景的示例，复制提示词试一试。</p>
+        </a>
+      </div>
+      <p id="empty" hidden>没有匹配的教程，试试更短的关键词。<button type="button">查看全部教程</button></p>
+    </div>
+  </main>
+  <footer class="wrap"><b>© 2026 欢喜茉莉 AI</b><a href="./index.html">返回首页 ↑</a></footer>
+</body>
+</html>

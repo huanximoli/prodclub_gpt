@@ -100,6 +100,16 @@
 
 [所选模型当前容量不足，怎么办？](./codex-capacity.html) 包含服务状态与用量排查、提交反馈、联系人工支持的消息模板和账号安全建议。
 
+## [教程中心](./tutorials.html)
+
+支持关键词搜索和按主题筛选。关闭 JavaScript 后仍能浏览全部链接。
+
+- [ChatGPT 提问练习](./chatgpt-prompts.html)
+- [Codex 网页练习](./codex-first-task.html)
+- [Codex 模型容量不足排查](./codex-capacity.html)
+
+新增独立文章时，可以复制一篇练习页，修改正文、标题、摘要、规范网址、分享信息、面包屑和 JSON-LD。在 tutorials.html 的 entries 区域添加链接，沿用现有分类名称和分隔符，填写搜索关键词。新增分类时同步添加筛选按钮。最后将文章正式网址加入 sitemap.xml，首页章节无需单独提交。
+
 ## 本地预览与维护
 
 下载仓库并解压，保持目录结构不变，双击 [index.html](./index.html) 即可在浏览器中预览，无需安装依赖。
@@ -115,9 +125,11 @@
 
 ### 上线与搜索收录
 
+将 [404.html](./404.html) 放在发布根目录。访问不存在的页面时，浏览器会直接前往 ProdClub 推广链接。此页无需加入站点地图。更换推广码时，请同步更新脚本、无脚本跳转、手动链接和页面文字。发布后用不存在的多级路径测试跳转，并确认正常教程仍能打开。
+
 正式首页为 [https://aizhichong.top/](https://aizhichong.top/)，由腾讯云 EdgeOne Makers 托管。
 
-1. **发布静态文件。** 更新现有生产项目时，确保发布目录根部包含 index.html、codex-capacity.html、robots.txt、sitemap.xml 和 css/、js/、images/。如已用 HTML 文件验证站点，请一并保留验证文件。
+1. **发布静态文件。** 发布根目录下的所有 HTML 文件、robots.txt、sitemap.xml 和完整的 css/、js/、images/ 目录。如已用 HTML 文件验证站点，请一并保留验证文件。旧压缩包不包含教程中心。
 2. **检查公开网址。** 分别打开[首页](https://aizhichong.top/)、[排障指南](https://aizhichong.top/codex-capacity.html)、[抓取规则](https://aizhichong.top/robots.txt)和[网站地图](https://aizhichong.top/sitemap.xml)，确认无需登录、返回 HTTP 200，内容依次为两份不同的网页、纯文本和 XML。如果出现 EdgeOne 404，请检查发布目录和域名绑定。如果所有路径都显示首页，请检查回退规则。更换域名时同步更新两页的 canonical、og:url、结构化数据、抓取规则和网站地图。
 3. **提交首页。** 在[百度搜索资源平台](https://ziyuan.baidu.com/linksubmit/index)、[必应网站管理员工具](https://www.bing.com/webmasters/about)及 [Google Search Console](https://search.google.com/search-console/) 分别添加并验证站点，按平台提示提交公开首页网址。若使用 HTML 文件或标签验证，后续部署请保留验证文件或标签。
 4. **检查收录。** 查看各平台的抓取情况和索引状态。首页和 Codex 排障指南分别提交，章节锚点无需单独提交。以后增加独立教程时，为每篇设置独立标题、正文和站内链接，再把正式网址加入[网站地图](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap?hl=zh-cn)。

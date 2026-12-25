@@ -1,0 +1,33 @@
+.shelf { background: radial-gradient(ellipse at 76% 80%, #c9f6e8, transparent 48%), #effbf7 }
+.shelf .wrap { display: flex; align-items: center; justify-content: space-between; padding-block: 32px }
+.shelf h1 { margin: 0 0 8px; font-size: clamp(42px,5vw,66px) }
+.shelf img { width: 32%; max-width: 350px; height: auto; margin-right: 5% }
+.shelf .wrap > div { width: 55% }
+#finder:not([hidden]) { display: flex; align-items: center; gap: 12px; background: white; border: 1px solid #b4dcd2; border-radius: 16px; padding: 0 18px; margin-top: 24px; max-width: 530px; color: #006954; box-shadow: 0 8px 24px #0069540a }
+#finder:focus-within { outline: 2px solid var(--green) }
+#finder input { font: inherit; width: 100%; min-width: 0; height: 54px; border: 0; outline: none; background: transparent }
+.directory { padding-block: 34px 68px }
+#filters:not([hidden]) { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 20px }
+#filters button { padding: 8px 16px; border-radius: 24px; font-weight: bold }
+#filters button:hover { background: #effbf7 }
+#filters [aria-pressed=true],#filters [aria-pressed=true]:hover { color: white; background: var(--ink) }
+#filters span { margin-left: auto; color: var(--muted); font-size: 14px }
+.entries { display: grid; grid-template-columns: repeat(2,1fr); column-gap: 5% }
+.entries a { position: relative; border-top: 1px solid var(--line); padding: 24px 32px 26px 0; color: var(--ink); text-decoration: none }
+.entries a::after { content: '→'; position: absolute; right: 4px; top: 21px; font-size: 24px; transition: transform .16s }
+.entries a:hover::after { transform: translateX(4px) }
+.entries small,.entries a:hover { color: #006954 }
+.entries small { font-weight: bold; font-size: 14px }
+.entries h2 { font-size: clamp(19px,1.7vw,23px); margin: 9px 0; text-wrap: balance }
+.entries p { font-size: 15px }
+#empty button { color: #006954; text-decoration: underline; padding: 12px }
+@media (max-width: 800px) {
+  .entries { grid-template-columns: 1fr }
+  .shelf .wrap { position: relative }
+  .shelf .wrap > div { width: 100% }
+  .shelf p { width: 69%; font-size: 14px }
+  .shelf img { position: absolute; top: 32px; right: 0; width: 31%; margin: 0; max-width: 136px }
+  #filters button { padding: 8px 11px; font-size: 14px }
+  #finder input { font-size: 16px }
+  .directory { padding-top: 22px }
+}

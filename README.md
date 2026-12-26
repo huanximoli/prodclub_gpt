@@ -7,7 +7,7 @@
 <p align="center">Plus / Pro 套餐对比 · ProdClub 优惠码 · Codex 编程入门</p>
 
 <p align="center">
-  <a href="https://aizhichong.top/">访问正式网站</a> · <strong>ProdClub 优惠码 <code>2D6HA3</code></strong><br>
+  <a href="https://aizhichong.top/">访问正式网站</a> · <strong>ProdClub 优惠码 <code>FNHN5S</code></strong><br>
   <a href="#套餐对比">查看月价</a> ·
   <a href="#codex-接码">Codex 接码</a> ·
   <a href="#充值流程">了解充值流程</a> ·
@@ -22,7 +22,7 @@
 - **有质保，可开发票**。质保期限见[售后条款](https://prodclub.ai/guide/refund)。带「可开发票」标记的支付宝订单可在开通后申请，按[开票说明](https://prodclub.ai/guide/invoice)另收开票金额的 6%。
 - **通常 1–2 分钟到账**。完成开通所需步骤后，订单页会自动显示结果。如需额外验证，时间可能延长。
 
-[查看 ProdClub 报价（第三方推广链接）](https://prodclub.ai/r/2D6HA3) · [查看开通条件与流程](#充值流程)
+[查看 ProdClub 报价（第三方推广链接）](https://prodclub.ai/r/FNHN5S) · [查看开通条件与流程](#充值流程)
 
 个人号代充需提供登录会话。本站与 OpenAI 无隶属关系，不处理付款，也不收集登录凭据。
 
@@ -37,11 +37,11 @@
 | Pro 20x | ¥1,588 | **¥1,328** | ¥260 |
 | Pro 50x | ¥4,300 | **¥3,588** | ¥712 |
 
-以上为 2026 年 12 月 25 日记录的 ProdClub 人民币报价，使用优惠码 `2D6HA3`。价格不会自动更新，请以订单页实付金额为准。档位名称沿用平台标注，具体功能与用量限制请查阅 [ChatGPT 官方套餐说明](https://chatgpt.com/pricing/)。
+以上为 2026 年 12 月 25 日记录的 ProdClub 人民币报价，使用优惠码 `FNHN5S`。价格不会自动更新，请以订单页实付金额为准。档位名称沿用平台标注，具体功能与用量限制请查阅 [ChatGPT 官方套餐说明](https://chatgpt.com/pricing/)。
 
 ## Codex 接码
 
-**¥19.88 / 份**，标价 ¥25，使用推广码 `2D6HA3` 可省 ¥5.12。接码单独计费，不含 ChatGPT 订阅。价格记录于 2026 年 12 月 24 日，以 [ProdClub 推广页](https://prodclub.ai/r/2D6HA3) 的实际报价为准。
+**¥19.88 / 份**，标价 ¥25，使用推广码 `FNHN5S` 可省 ¥5.12。接码单独计费，不含 ChatGPT 订阅。价格记录于 2026 年 12 月 24 日，以 [ProdClub 推广页](https://prodclub.ai/r/FNHN5S) 的实际报价为准。
 
 仅用于 Codex 登录短信验证，一个号码限一个账号使用，不适用于 ChatGPT 注册或换设备登录。有效期以订单页为准。短信由第三方平台接收，本站不收集验证码。详见 [ProdClub 帮助中心](https://prodclub.ai/help)。
 
@@ -49,7 +49,7 @@
 
 **个人账号开通条件**　根据 [ProdClub 帮助中心](https://prodclub.ai/help#activation) 的说明，付款后还需提供登录会话（Session）。这是可用于访问账号的凭据，请在付款前确认是否接受这一要求。
 
-1. **核对套餐。** 在 [ProdClub 报价页](https://prodclub.ai/r/2D6HA3) 选择档位，确认优惠码、订阅周期和最终价格。
+1. **核对套餐。** 在 [ProdClub 报价页](https://prodclub.ai/r/FNHN5S) 选择档位，确认优惠码、订阅周期和最终价格。
 2. **检查开通和退款条件。** 确认现有订阅能否续费或升级，阅读[退款与售后规则](https://prodclub.ai/guide/refund)。
 3. **保留订单信息。** 平台通过邮箱发送订单通知。已下单的用户请保存订单号和付款凭证，避免重复付款。
 4. **核实结果。** 在订单页查看进度，再到 ChatGPT 核对订阅状态。付款后未开通，可在订单页申请退款或联系平台客服。

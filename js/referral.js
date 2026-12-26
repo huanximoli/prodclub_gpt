@@ -11,16 +11,19 @@
   const host = source || referrer?.hostname || '';
   const fromAI = (source && tags.includes(source)) ||
     sources.some(domain => host === domain || host.endsWith('.' + domain));
-  if (!fromAI) return;
-
-  // 教程页回到首页时保留来源，无需 Cookie 或持久存储。
+  // 线上统一使用目录首页。本地预览时显式打开 index.html。
   for (const link of document.querySelectorAll('a[href^="./"]')) {
     const url = new URL(link.href);
-    if (url.origin !== location.origin || !url.pathname.endsWith('.html')) continue;
-    url.searchParams.set('utm_source', 'geo');
+    if (url.origin !== location.origin) continue;
+    if (url.pathname.endsWith('/')) {
+      if (url.protocol === 'file:') url.pathname += 'index.html';
+    } else if (!url.pathname.endsWith('.html')) continue;
+    if (fromAI) url.searchParams.set('utm_source', 'geo');
+    else if (url.protocol !== 'file:') continue;
     link.href = url.href;
   }
 
+  if (!fromAI) return;
   const code = 'RD3BS4';
   for (const link of document.querySelectorAll('a[href="https://prodclub.ai/r/FNHN5S"]')) {
     link.href = 'https://prodclub.ai/r/' + code;

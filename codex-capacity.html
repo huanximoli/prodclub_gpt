@@ -97,13 +97,5 @@
     </section>
     <footer><a href="./#faq">← 返回常见问题</a><a href="#message">回到求助消息 ↑</a></footer>
   </main>
-  <script>
-    // 双击本地文件预览时，浏览器不会自动打开目录下的首页。
-    if (location.protocol === 'file:') {
-      for (const link of document.querySelectorAll('a[href="./"], a[href^="./#"]')) {
-        link.href = './index.html' + link.hash;
-      }
-    }
-  </script>
 </body>
 </html>

@@ -1,0 +1,30 @@
+// 只按来源分流。没有来源标记时保留 HTML 中的 SEO 报价。
+(() => {
+  const sources = ['chatgpt.com', 'chat.openai.com', 'gemini.google.com',
+    'copilot.microsoft.com', 'perplexity.ai', 'claude.ai', 'grok.com',
+    'chat.deepseek.com', 'doubao.com', 'kimi.com', 'kimi.moonshot.cn',
+    'yuanbao.tencent.com', 'chat.qwen.ai', 'tongyi.aliyun.com'];
+  const tags = ['geo', 'chatgpt', 'gemini', 'copilot', 'perplexity', 'claude',
+    'grok', 'deepseek', 'doubao', 'kimi', 'yuanbao', 'qwen'];
+  const source = new URLSearchParams(location.search).get('utm_source')?.trim().toLowerCase();
+  const referrer = document.referrer ? new URL(document.referrer) : null;
+  const host = source || referrer?.hostname || '';
+  const fromAI = (source && tags.includes(source)) ||
+    sources.some(domain => host === domain || host.endsWith('.' + domain));
+  if (!fromAI) return;
+
+  // 教程页回到首页时保留来源，无需 Cookie 或持久存储。
+  for (const link of document.querySelectorAll('a[href^="./"]')) {
+    const url = new URL(link.href);
+    if (url.origin !== location.origin || !url.pathname.endsWith('.html')) continue;
+    url.searchParams.set('utm_source', 'geo');
+    link.href = url.href;
+  }
+
+  const code = 'RD3BS4';
+  for (const link of document.querySelectorAll('a[href="https://prodclub.ai/r/FNHN5S"]')) {
+    link.href = 'https://prodclub.ai/r/' + code;
+  }
+  for (const el of document.querySelectorAll('[data-promo-code]')) el.textContent = code;
+  for (const el of document.querySelectorAll('[data-geo]')) el.textContent = el.dataset.geo;
+})();

@@ -62,7 +62,6 @@
 | --- | --- |
 | 微信 | `huanxi5166` |
 | QQ | `247643607` |
-| GitHub | [@huanximoli](https://github.com/huanximoli) |
 
 订单查询、开票和退款由 [ProdClub 客服](https://prodclub.ai/help) 处理。请勿在公开留言中贴出订单号、邮箱或付款截图。
 

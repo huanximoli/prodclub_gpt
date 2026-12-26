@@ -35,7 +35,7 @@ header { position: sticky; top: 0; background: #fffffffa; border-bottom: 1px sol
 .brand { font-size: 22px; font-weight: 750; letter-spacing: -.04em }
 .brand img { margin-right: 10px }
 .brand span { margin-left: 6px; color: var(--mint) }
-nav { gap: clamp(14px, calc(5vw - 42px), 28px); font-size: 15px }
+nav { gap: clamp(12px, calc(5vw - 44px), 22px); font-size: 15px }
 nav a { position: relative; font-weight: 500 }
 nav a:hover,nav [aria-current] { color: var(--green); text-decoration: none }
 nav [aria-current]::after { content: ""; position: absolute; inset: auto 20% -9px; height: 3px; border-radius: 2px; background: var(--mint) }
@@ -102,7 +102,7 @@ h1 span,h2 span { color: var(--mint) }
 .conditions strong { font-size: 18px }
 .conditions p { margin: 10px 0 }
 #recharge { border-bottom: 1px solid var(--line) }
-@media (min-width: 1001px) and (max-width: 1150px) {
+@media (min-width: 1001px) and (max-width: 1210px) {
   nav { gap: 10px; font-size: 14px }
   .bar .brand { font-size: 19px }
   .bar { gap: 12px }
@@ -160,13 +160,43 @@ article p { margin-top: 10px }
 }
 #compare,footer { border-top: 1px solid var(--line) }
 ol { margin: 0; padding: 0; list-style: none; counter-reset: step }
-li { position: relative; padding-left: 54px; counter-increment: step }
-li::before { content: counter(step); position: absolute; left: 0; top: -3px; font-weight: bold; color: var(--green); background: #def8ee; border-radius: 50%; width: 36px; line-height: 36px; text-align: center }
-li + li { margin-top: 32px }
+ol > li { position: relative; padding-left: 54px; counter-increment: step }
+ol > li::before { content: counter(step); position: absolute; left: 0; top: -3px; font-weight: bold; color: var(--green); background: #def8ee; border-radius: 50%; width: 36px; line-height: 36px; text-align: center }
+ol > li + li { margin-top: 32px }
 li h3 { color: var(--ink) }
 blockquote { background: #f1faf7; padding: 18px; border-radius: 12px; margin-top: 16px; font-size: 15px }
 .grid blockquote { margin: 0 14px 14px }
 blockquote button { display: block; margin-top: 10px; padding: 0; color: var(--green); font-weight: bold }
+#enterprise { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: clamp(28px,5vw,76px) }
+#enterprise p { margin-top: 14px }
+#enterprise ul { display: grid; grid-template-columns: repeat(auto-fit,minmax(218px,1fr)); gap: 14px; list-style: none; padding: 0; margin: 26px 0 0 }
+#enterprise li { color: var(--ink); font-weight: 600 }
+#enterprise li::before { content: "✓"; display: inline-block; text-align: center; margin-right: 9px; width: 24px; line-height: 24px; border-radius: 50%; background: #def8ee; color: #006954 }
+.inquiry { background: #e9f8f3; border-radius: 20px; padding: clamp(20px,2.5vw,32px) }
+.inquiry blockquote { background: white; margin-bottom: 18px; color: var(--ink) }
+.inquiry .btn { width: fit-content }
+.bulk-prices { grid-column: 1 / -1; min-width: 0; scroll-margin-top: 16px }
+.bulk-prices table { width: 100%; margin-top: 18px; border: 1px solid var(--line); border-radius: 16px; border-spacing: 0; overflow: hidden; font-variant-numeric: tabular-nums }
+.bulk-prices :is(th,td) { padding: 13px 16px; text-align: center }
+.bulk-prices th:first-child { text-align: left; width: 30% }
+.bulk-prices thead { background: #e9f8f3; color: #006954 }
+.bulk-prices tbody :is(th,td) { border-top: 1px solid var(--line) }
+.bulk-prices tbody + tbody tr:first-child > * { border-top: 2px solid #b9ded4 }
+.bulk-prices tbody tr:hover { background: #f4faf8 }
+.bulk-prices td:last-child { color: #006954 }
+#bulk-note { font-size: 14px }
+@media (max-width: 760px) {
+  .bulk-prices table { table-layout: fixed; font-size: clamp(12px, 3.45vw, 15px); line-height: 1.5 }
+  .bulk-prices :is(th,td) { padding: 10px 2px }
+  .bulk-prices th:first-child { padding-left: 8px }
+  .bulk-prices td { white-space: nowrap }
+}
+@media (max-width: 520px) {
+  .bulk-prices thead span { display: block; font-weight: 400 }
+}
+@media (max-width: 900px) {
+  #enterprise { grid-template-columns: 1fr }
+}
 #faq .wrap { max-width: 850px }
 #faq h2 { margin-bottom: 20px }
 #faq details { border-bottom: 1px solid #d6e6e2 }
@@ -179,6 +209,8 @@ footer a,footer b { white-space: nowrap }
 @media (max-width: 1000px) {
   .grid { grid-template-columns: repeat(2,1fr) }
   .actions .btn { padding-inline: 15px; font-size: 15px }
+}
+@media (max-width: 1070px) {
   .bar { flex-wrap: wrap; min-height: 66px; gap: 12px }
   .bar .dark { margin-left: auto }
   nav { order: 4; width: 100%; flex-wrap: wrap; justify-content: center; padding-bottom: 18px }

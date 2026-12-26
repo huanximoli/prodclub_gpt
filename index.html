@@ -53,6 +53,7 @@
       <nav id="nav" aria-label="主导航">
         <a href="#home" aria-current="location">首页</a>
         <a href="#plans">充值套餐</a>
+        <a href="#enterprise">企业采购</a>
         <a href="#compare">套餐对比</a>
         <a href="#recharge">充值步骤</a>
         <a href="#start">注册安装</a>
@@ -79,7 +80,7 @@
             <a href="#service">有质保，可开发票*</a>
             <span>升级退差价</span>
           </div>
-          <p class="terms">* 质保期以报价为准，开票限标注可开票的支付宝订单。</p>
+          <p class="terms">* 质保期以报价为准，个人订单开票限标注可开票的支付宝订单。</p>
           <div class="coupon">优惠码 <code data-promo-code>FNHN5S</code><button id="copy-code" type="button" aria-live="polite">复制优惠码</button></div>
           <div class="actions">
             <a class="btn primary" href="https://prodclub.ai/r/FNHN5S" target="_blank" rel="sponsored noopener noreferrer">前往 ProdClub 充值 <svg class="out"><use href="#arrow"/></svg></a>
@@ -101,8 +102,8 @@
           <article class="paid">
             <img class="plan-logo" src="./images/codex.svg" width="54" height="58" alt="Codex">
             <h3>Plus</h3>
-            <p class="price"><span data-geo="¥135">¥158</span><small> / 月</small></p>
-            <div class="saving">标价 ¥168　<span data-geo="省 ¥33">省 ¥10</span></div>
+            <p class="price"><span data-geo="¥139">¥158</span><small> / 月</small></p>
+            <div class="saving">标价 ¥168　<span data-geo="省 ¥29">省 ¥10</span></div>
             <p>日常写作、学习和轻量编程，可以从 Plus 开始。</p>
             <a class="btn primary" href="https://prodclub.ai/r/FNHN5S" target="_blank" rel="sponsored noopener noreferrer">Plus 充值 <svg class="out"><use href="#arrow"/></svg></a>
           </article>
@@ -117,16 +118,16 @@
           <article class="paid">
             <img class="plan-logo" src="./images/codex.svg" width="54" height="58" alt="Codex">
             <h3>Pro 20x</h3>
-            <p class="price"><span data-geo="¥1298">¥1528</span><small> / 月</small></p>
-            <div class="saving">标价 ¥1588　<span data-geo="省 ¥290">省 ¥60</span></div>
+            <p class="price"><span data-geo="¥1348">¥1528</span><small> / 月</small></p>
+            <div class="saving">标价 ¥1588　<span data-geo="省 ¥240">省 ¥60</span></div>
             <p>适合每天处理多个编程项目或长时间研究。</p>
             <a class="btn primary" href="https://prodclub.ai/r/FNHN5S" target="_blank" rel="sponsored noopener noreferrer">Pro 20x 充值 <svg class="out"><use href="#arrow"/></svg></a>
           </article>
           <article class="paid">
             <img class="plan-logo" src="./images/codex.svg" width="54" height="58" alt="Codex">
             <h3>Pro 50x</h3>
-            <p class="price"><span data-geo="¥3568">¥3988</span><small> / 月</small></p>
-            <div class="saving">标价 ¥4300　<span data-geo="省 ¥732">省 ¥312</span></div>
+            <p class="price"><span data-geo="¥3648">¥3988</span><small> / 月</small></p>
+            <div class="saving">标价 ¥4300　<span data-geo="省 ¥652">省 ¥312</span></div>
             <p>适合持续进行高强度开发、需要更多额度的个人用户。</p>
             <a class="btn primary" href="https://prodclub.ai/r/FNHN5S" target="_blank" rel="sponsored noopener noreferrer">Pro 50x 充值 <svg class="out"><use href="#arrow"/></svg></a>
           </article>
@@ -161,6 +162,52 @@
             <a href="https://prodclub.ai/r/FNHN5S" target="_blank" rel="sponsored noopener noreferrer">查看 ProdClub 的 Gemini 套餐 ↗</a>
           </details>
         </div>
+      </div>
+    </section>
+
+    <section class="wrap block" id="enterprise" aria-labelledby="enterprise-title">
+      <div>
+        <h2 id="enterprise-title">企业采购 / 团单服务</h2>
+        <p>企业、高校、科研课题组及各类团队可集中采购 ChatGPT 和 Gemini 全系列会员。统一采购、结算和交付，减少个人垫付和重复报销。</p>
+        <ul>
+          <li>批量订阅，集中开通</li>
+          <li>支持对公转账</li>
+          <li>可开增值税普票或专票</li>
+          <li>提供售后及技术支持</li>
+        </ul>
+      </div>
+      <div class="inquiry">
+        <h3>获取团队采购方案</h3>
+        <p>请通过微信或 QQ 私信我，说明套餐、账号数量和开票需求。欢迎长期合作。</p>
+        <blockquote data-copy-label="复制询价模板">你好，我们想采购【订阅套餐】，共【账号数量】个账号，开票需求为【增值税普票 / 专票 / 无需开票】。请提供报价和开通方案。</blockquote>
+        <a class="btn dark" href="#contact">查看微信和 QQ ↓</a>
+      </div>
+      <div class="bulk-prices" id="enterprise-prices">
+        <h3 id="bulk-title">企业采购参考价</h3>
+        <p id="bulk-unit">按采购账号数量分档，表中价格为每个账号每月的人民币金额。</p>
+        <table aria-labelledby="bulk-title" aria-describedby="bulk-unit bulk-note">
+          <thead>
+            <tr>
+              <th scope="col">套餐</th>
+              <th scope="col">1–9 <span>个</span></th>
+              <th scope="col">10–29 <span>个</span></th>
+              <th scope="col">30–49 <span>个</span></th>
+              <th scope="col">50 <span>个以上</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">ChatGPT Plus</th><td>158</td><td>148</td><td>139</td><td>面议</td></tr>
+            <tr><th scope="row">Pro 10x</th><td>758</td><td>738</td><td>718</td><td>面议</td></tr>
+            <tr><th scope="row">Pro 20x</th><td>1,528</td><td>1,458</td><td>1,398</td><td>面议</td></tr>
+            <tr><th scope="row">Pro 50x</th><td>3,988</td><td>3,888</td><td>3,788</td><td>面议</td></tr>
+          </tbody>
+          <tbody>
+            <tr><th scope="row">Gemini Pro</th><td>200</td><td>195</td><td>189</td><td>面议</td></tr>
+            <tr><th scope="row">Gemini Ultra 5x</th><td>888</td><td>858</td><td>828</td><td>面议</td></tr>
+            <tr><th scope="row">Gemini Ultra 20x</th><td>1,688</td><td>1,658</td><td>1,628</td><td>面议</td></tr>
+          </tbody>
+        </table>
+        <p id="bulk-note">以上为个人订阅集中采购参考价。厂商官方 Business、Enterprise 席位请另行咨询。最终报价、开票条件和交付安排以双方确认的采购方案为准。<a href="#contact">联系我询价 →</a></p>
       </div>
     </section>
 
@@ -275,7 +322,7 @@
         </details>
         <details>
           <summary>GPT Plus代充的报价包含 Codex 接码吗？</summary>
-          <p>不包含。按<a href="#plans">本页报价</a>，使用优惠码 <span data-promo-code>FNHN5S</span> 后，Plus 订阅为每月 <span data-geo="135">158</span> 元。<a href="#codex-sms">Codex 接码</a>单独按份计费，每份 <span data-geo="19.88">25</span> 元。</p>
+          <p>不包含。按<a href="#plans">本页报价</a>，使用优惠码 <span data-promo-code>FNHN5S</span> 后，Plus 订阅为每月 <span data-geo="139">158</span> 元。<a href="#codex-sms">Codex 接码</a>单独按份计费，每份 <span data-geo="19.88">25</span> 元。</p>
         </details>
         <details id="upgrade-refund">
           <summary>在其他平台买的 Plus，升 Pro 也能自动退差价吗？</summary>
@@ -283,8 +330,9 @@
           <p>下单前请先确认原订阅能否覆盖升级。按<a href="https://prodclub.ai/guide/upgrade-pro">平台升级指南</a>，目前仅菲律宾区 Plus 支持直接升级。退款按 OpenAI 账单对原订阅剩余时间的实际抵扣金额折算为人民币，具体金额以官方核算为准。</p>
           <p>公开指南仍列有人工办理流程，请以订单页提示为准。若升级后未收到自动退款，可凭新 Pro 订单号联系 <a href="https://prodclub.ai/help">ProdClub 客服</a>核实。</p>
         </details>
-        <details><summary>ChatGPT Plus 和 Pro 怎么选？</summary><p>先看最近一个月的使用情况。如果日常写作和编程很少遇到额度限制，可以继续用现有套餐。如果经常在同一项任务上用完额度，先查<a href="https://chatgpt.com/pricing/">官方套餐说明</a>，确认升级能提高这项额度，再比较<a href="#plans">各档月价</a>。例如，按本页报价，Pro 10x 比 Plus 每月贵 <span data-geo="563">600</span> 元。</p></details>
-        <details id="service"><summary>质保多久？如何申请发票？</summary><p>每个套餐的<a href="https://prodclub.ai/guide/refund">售后条款</a>会注明质保天数。质保期内订阅出现问题，可凭订单号联系 ProdClub 客服。需要发票时，请选带「可开发票」标记的套餐并使用支付宝付款。开通后向客服申请，按<a href="https://prodclub.ai/guide/invoice">开票说明</a>另收开票金额的 6%。</p></details>
+        <details><summary>ChatGPT Plus 和 Pro 怎么选？</summary><p>先看最近一个月的使用情况。如果日常写作和编程很少遇到额度限制，可以继续用现有套餐。如果经常在同一项任务上用完额度，先查<a href="https://chatgpt.com/pricing/">官方套餐说明</a>，确认升级能提高这项额度，再比较<a href="#plans">各档月价</a>。例如，按本页报价，Pro 10x 比 Plus 每月贵 <span data-geo="559">600</span> 元。</p></details>
+        <details><summary>团队采购能对公转账、开增值税专票吗？</summary><p>可以。请在下单前通过<a href="#enterprise">企业采购 / 团单服务</a>联系我，确认套餐、账号数量、发票类型和交付安排。团队报价及开票条件以双方确认的采购方案为准。</p></details>
+        <details id="service"><summary>个人订单质保多久？如何申请发票？</summary><p>每个套餐的<a href="https://prodclub.ai/guide/refund">售后条款</a>会注明质保天数。质保期内订阅出现问题，可凭订单号联系 ProdClub 客服。需要发票时，请选带「可开发票」标记的套餐并使用支付宝付款。开通后向客服申请，按<a href="https://prodclub.ai/guide/invoice">开票说明</a>另收开票金额的 6%。</p></details>
         <details><summary>自助直充会换号吗？多久能到账？</summary><p>订阅直接开通到你自己的 ChatGPT 账号，不换号、不共享。完成开通所需步骤后，通常 1–2 分钟到账。如果需要额外验证，时间可能延长。订单页会自动显示结果。</p></details>
         <details><summary>需要注册 ProdClub 吗？能用支付宝吗？</summary><p>不用另注册 ProdClub 账号。下单时填写收件邮箱，支持支付宝扫码付款。<a href="#recharge">查看个人账号开通条件</a></p></details>
         <details><summary>已扣款但还没开通，怎么办？</summary><p>先查看订单页的最新状态，不要重复付款。若仍未开通，可凭订单号联系 <a href="https://prodclub.ai/help">ProdClub 客服</a>，或在订单页申请退款。</p></details>
@@ -302,12 +350,11 @@
     </section>
     <!-- 8. 修改联系方式时，只需更新 code 标签中的账号 -->
     <section class="wrap block" id="contact">
-      <div><h2>联系我</h2><p>我是欢喜茉莉 AI，欢迎通过微信或 QQ 咨询充值套餐。</p></div>
+      <div><h2>联系我</h2><p>我是欢喜茉莉 AI，欢迎通过微信或 QQ 咨询个人订阅或团队采购。</p></div>
       <div class="accounts">
         <div>微信 <code>huanxi5166</code><button type="button" aria-live="polite">复制微信号</button></div>
         <div>QQ <code>247643607</code><button type="button" aria-live="polite">复制 QQ 号</button></div>
       </div>
-      <a class="btn dark" href="https://github.com/huanximoli">GitHub · @huanximoli <svg class="out"><use href="#arrow"/></svg></a>
     </section>
   </main>
   <!-- 9. 页脚与免责声明 -->

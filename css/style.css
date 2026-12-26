@@ -141,13 +141,14 @@ article p { margin-top: 10px }
 .lesson p { margin-bottom: 12px }
 /* 套餐对比：宽屏按列对齐，小屏按套餐阅读 */
 .tiers { margin: 28px 0 18px; border: 1px solid var(--line); border-radius: 18px; overflow: hidden }
-.tier-head,.tier { display: grid; grid-template-columns: 13% 16% 1.25fr 1fr; gap: 20px; padding: 20px 24px; align-items: center }
+.tier-head,.tier { display: grid; grid-template-columns: minmax(90px, 10%) minmax(128px, 13%) 1.25fr 1fr .75fr; gap: 20px; padding: 20px 24px; align-items: center }
 .tier-head { background: #e9f8f3; color: #006954; font-size: 15px; font-weight: bold; padding-block: 13px }
 .tier { border-top: 1px solid var(--line) }
 .tier h3 { margin: 0 }
 .tier strong { color: #006954; font-size: 24px; white-space: nowrap }
 .tier small { font-size: 14px; font-weight: normal; color: var(--muted) }
 .tier p { font-size: 15px }
+.tier p b { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
 #compare .tier-note { font-size: 14px }
 @media (max-width: 950px) {
   .tier-head { display: none }
@@ -155,7 +156,7 @@ article p { margin-top: 10px }
   .tier-head + .tier { border-top: 0 }
   .tier h3 { color: var(--ink) }
   .tier p { grid-column: 1 / -1 }
-  .tier p:last-child::before { content: "适合场景 · "; color: #006954; font-weight: bold }
+  .tier p b { position: static; width: auto; height: auto; clip-path: none; color: #006954; margin-right: .5em }
 }
 #compare,footer { border-top: 1px solid var(--line) }
 ol { margin: 0; padding: 0; list-style: none; counter-reset: step }

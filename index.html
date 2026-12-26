@@ -52,9 +52,9 @@
       <nav id="nav" aria-label="主导航">
         <a href="#home" aria-current="location">首页</a>
         <a href="#plans">充值套餐</a>
+        <a href="#compare">套餐对比</a>
         <a href="#recharge">充值步骤</a>
         <a href="#start">注册安装</a>
-        <a href="#compare">套餐对比</a>
         <a href="#features">功能介绍</a>
         <a href="./tutorials.html">教程中心</a>
         <a href="#faq">常见问题</a>
@@ -163,6 +163,42 @@
       </div>
     </section>
 
+    <!-- 4. 官方美元月费与上方第三方报价分开呈现 -->
+    <section class="wrap block" id="compare" aria-labelledby="compare-title">
+      <h2 id="compare-title">Plus 和三档 Pro 有什么区别？</h2>
+      <p>四档都能用 Codex、上传文件、生成图片和做深度研究。升级到 Pro 可使用 Pro 模型，处理更长的对话和代码任务，生成图片也更快。</p>
+      <div class="tiers">
+        <div class="tier-head" aria-hidden="true"><span>套餐</span><span>官方月费（美元）</span><span>功能与用量</span><span>适合的使用场景</span><span>适合人群</span></div>
+        <div class="tier">
+          <h3>Plus</h3><strong>$20<small> / 月</small></strong>
+          <p>支持高级推理、文档分析和 Codex 编程，每周额度低于 Pro。</p>
+          <p><b>适合场景</b>日常写作、学习、读报告，偶尔写代码或排查错误。</p>
+          <p><b>适合人群</b>学生、上班族、编程初学者。</p>
+        </div>
+        <div class="tier">
+          <h3>Pro 100</h3><strong>$100<small> / 月</small></strong>
+          <p>增加每周额度，提供更大的上下文和更高的深度研究额度。未包含 Ultrafast 超高速模式。</p>
+          <p><b>适合场景</b>经常用完 Plus 额度，需要分析长文档或连续修改多个代码文件。</p>
+          <p><b>适合人群</b>研究生、数据分析师、独立开发者。</p>
+        </div>
+        <div class="tier">
+          <h3>Pro 200</h3><strong>$200<small> / 月</small></strong>
+          <p>每周额度高于 Pro 100。GPT-6.2 Sol Work 支持 Ultrafast，在 Codex 中该模型名为 GPT-6.2 Sol。</p>
+          <p><b>适合场景</b>每天用 Codex 开发、测试和调试，希望缩短多轮任务的等待时间。</p>
+          <p><b>适合人群</b>每天使用 Codex 的开发和测试工程师。</p>
+        </div>
+        <div class="tier">
+          <h3>Pro 500</h3><strong>$500<small> / 月</small></strong>
+          <p>三档中每周额度最高。除 Pro 200 支持的模型外，最多还有 3 款模型可用 Ultrafast。</p>
+          <p><b>适合场景</b>长期并行处理多个项目，频繁进行深度研究，Pro 200 额度仍不够用。</p>
+          <p><b>适合人群</b>多项目技术负责人、密集分析文献的科研人员。</p>
+        </div>
+      </div>
+      <p class="tier-note">Pro 的每周额度由 ChatGPT 和 Codex 共享，具体消耗随任务而变。可在「设置 → 用量」查看剩余额度。<br>
+        以上为 OpenAI 美元月费，<a href="#plans">上方人民币价格</a>为第三方报价。详见 <a href="https://chatgpt.com/pricing/">官方定价</a>和 <a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers">Pro 档位说明</a>。</p>
+      <p class="tier-note">还有额度却用不了 Codex？升级前先看<a href="./codex-capacity.html">“所选模型当前容量不足”排查指南</a>。</p>
+    </section>
+
     <!-- 充值流程只作说明，不在本站处理订单或登录信息 -->
     <section class="wrap block lesson" id="recharge">
       <div>
@@ -182,7 +218,7 @@
       </ol>
     </section>
 
-    <!-- 4. 有序列表表示操作顺序，示例可以直接复制 -->
+    <!-- 5. 有序列表表示操作顺序，示例可以直接复制 -->
     <section class="wrap block lesson" id="start">
       <div><span>CHATGPT</span><h2>注册与安装</h2><p>浏览器就能开始，安装应用是可选步骤。</p></div>
       <ol>
@@ -191,38 +227,6 @@
         <li><h3>发起第一次对话</h3>登录后新建聊天，把下面的问题粘贴到输入框发送。回答太难时，可以追问“换个生活中的例子”。<blockquote>我第一次学做网页，每天有 20 分钟。请安排三天的学习计划，每天给我一个能在浏览器里验证的小练习。</blockquote></li>
       </ol>
     </section>
-    <!-- 5. 官方美元月费与上方第三方报价分开呈现 -->
-    <section class="wrap block" id="compare" aria-labelledby="compare-title">
-      <h2 id="compare-title">Plus 和三档 Pro 有什么区别？</h2>
-      <p>四档都能用 Codex、上传文件、生成图片和做深度研究。升级到 Pro 可使用 Pro 模型，处理更长的对话和代码任务，生成图片也更快。</p>
-      <div class="tiers">
-        <div class="tier-head" aria-hidden="true"><span>套餐</span><span>官方月费（美元）</span><span>功能与用量</span><span>适合的使用场景</span></div>
-        <div class="tier">
-          <h3>Plus</h3><strong>$20<small> / 月</small></strong>
-          <p>支持高级推理、文档分析和 Codex 编程，每周额度低于 Pro。</p>
-          <p>日常写作、学习、读报告，偶尔写代码或排查错误。</p>
-        </div>
-        <div class="tier">
-          <h3>Pro 100</h3><strong>$100<small> / 月</small></strong>
-          <p>增加每周额度，提供更大的上下文和更高的深度研究额度。未包含 Ultrafast 超高速模式。</p>
-          <p>经常用完 Plus 额度，需要分析长文档或连续修改多个代码文件。</p>
-        </div>
-        <div class="tier">
-          <h3>Pro 200</h3><strong>$200<small> / 月</small></strong>
-          <p>每周额度高于 Pro 100。GPT-6.2 Sol Work 支持 Ultrafast，在 Codex 中该模型名为 GPT-6.2 Sol。</p>
-          <p>每天用 Codex 开发、测试和调试，希望缩短多轮任务的等待时间。</p>
-        </div>
-        <div class="tier">
-          <h3>Pro 500</h3><strong>$500<small> / 月</small></strong>
-          <p>三档中每周额度最高。除 Pro 200 支持的模型外，最多还有 3 款模型可用 Ultrafast。</p>
-          <p>长期并行处理多个项目，频繁进行深度研究，Pro 200 额度仍不够用。</p>
-        </div>
-      </div>
-      <p class="tier-note">Pro 的每周额度由 ChatGPT 和 Codex 共享，具体消耗随任务而变。可在「设置 → 用量」查看剩余额度。<br>
-        以上为 OpenAI 美元月费，<a href="#plans">上方人民币价格</a>为第三方报价。详见 <a href="https://chatgpt.com/pricing/">官方定价</a>和 <a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers">Pro 档位说明</a>。</p>
-      <p class="tier-note">还有额度却用不了 Codex？升级前先看<a href="./codex-capacity.html">“所选模型当前容量不足”排查指南</a>。</p>
-    </section>
-
     <!-- 6. 点击功能卡片，展开一条可以尝试的提示词 -->
     <section class="wrap block" id="features">
       <h2>ChatGPT 能做什么<span>？</span></h2>

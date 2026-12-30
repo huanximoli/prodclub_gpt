@@ -101,8 +101,23 @@ h1 span,h2 span { color: var(--mint) }
 .extras details { border-top: 1px solid var(--line); padding-bottom: 10px }
 .extras summary { padding-block: 16px 6px }
 .extras summary::after { top: 10px }
-.extras dl div { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line) }
-.extras dd { margin: 0; font-weight: bold; white-space: nowrap }
+
+.sms-link + .sms-link { margin-inline-start: 18px }
+#gemini { margin-top: 48px; padding-top: 36px; border-top: 1px solid var(--line) }
+#gemini h2 span { color: #487bea; background: linear-gradient(135deg,#ea4335 24%,#fbbc04 36%,#34a853 50%,#4285f4 62%); background-clip: text; -webkit-text-fill-color: transparent }
+.gemini-prices { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin: 24px 0 }
+.gemini-plan { background: white; padding: 22px; border: 1px solid var(--line); border-radius: 18px }
+.gemini-plan dl { margin: 16px 0 0; display: grid; grid-template-columns: 1fr 1fr }
+.gemini-plan dl div + div { border-left: 1px solid var(--line) }
+.gemini-plan dt { color: var(--muted); font-size: 15px }
+.gemini-plan dd { margin: 0; font: bold clamp(23px,2.3vw,32px)/1.4 Arial,sans-serif; font-variant-numeric: tabular-nums }
+#gemini .btn { width: fit-content; margin: 20px auto 0 }
+@media (max-width: 800px) {
+  .gemini-prices { grid-template-columns: 1fr; gap: 12px }
+  .gemini-plan { padding: 16px }
+  .gemini-plan dl { margin-top: 10px }
+  .sms-link + .sms-link { display: block; margin: 6px 0 0 }
+}
 .conditions { background: #f4faf8; border: 1px solid var(--line); padding: 20px; border-radius: 12px; margin-top: 24px }
 .conditions strong { font-size: 18px }
 .conditions p { margin: 10px 0 }
